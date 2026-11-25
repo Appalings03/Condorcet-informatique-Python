@@ -2,37 +2,6 @@
 ## ***Notes***
 jupytext --to notebook script.py
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## ***Correction Transcription***
 
 
@@ -82,5 +51,3 @@ Ici vous voyez, on a plein accès aux commentaires. Alors, elle fonctionne comme
 Donc je vous mets des fichards sur vous de l'anérité. Et alors l'exercice 3 n'est pas très compliqué, on a un visionnaire, clé-valeur, donc les clés c'est 0, 1, 2, les valeurs 1, 10, 20, vous voulez faire la somme des clés ? des valeurs, la somme des valeurs. Comment faire la somme des valeurs ? Somme et mon dictionnaire .value si vous accédez aux valeurs. Ça, c'est une trace. Et puis après, vous obdétez votre dictionnaire, par exemple, avec une nouvelle clé, et vous lui associez la nouvelle valeur et vous lui associez la nouvelle valeur, et vous lui associez la somme des différentes valeurs. Ça va ? De toute façon, je te l'explique aussi tout à l'heure, c'est ceci : mon dictionnaire entre crochet et nouvelle clé égale nouvelle valeur. Deux façons de faire pour ajouter une valeur au dictionnaire. Bien comprendre qu'un dictionnaire, les couples clé-valeurs, leur ordre n'a aucune importance. Donc ici le nouveau 31, il est affiché en dernière position, mais on s'en trouve ça en fait, il n'y a pas de position dans un dictionnaire. C'est juste des couples clé-valeurs et il n'y a pas de position à tout. Voilà, c'est stocké comme ça en machine. Voilà, l'inferm 6.4, on va essayer un peu de voir comment faire pour la semaine prochaine. Petit indice, attention que vous allez travailler sur votre liste initial, donc vaut mieux soit quand il y a une vide, soit idéalement ici faire une copie votre liste initiale que vous avez ensuite transformé. Attention que vous travaillez sur votre liste initiale, vous la modifiez, c'est de créer une nouvelle liste, il faut mieux créer une copie de la première liste plutôt que de pointer de la première liste. Donc ici c'est important de copier. Je vais essayer d'insérer. Voilà, et alors je vais les voir aussi, ici je vous demande de vérifier les inputs de votre fonction. Donc il faut vérifier si l'input est bien une liste et que le nombre d'items est strictement positif et peut être. Voilà, donc essayez de voir comment on peut tester ça. Avec l'insertion par exemple, avec des... "Try" Comment ça va encore ça ? Try expect Try expect Donc un bloc try accept Sinon vous faites un petit classique Et je vous le conseille la semaine prochaine pour vous faire avec un petit try accept Try accept vous pouvez aller voir Ca se trouve dans le chapitre 4 Ca permet de faire des tests Des inputs de façon à votre proprement Voilà on s'est arrêté là ? Et donc pour la fois il y aura probablement un deuxième chapitre, donc les critiques de données, comment il y a des données dans un fichier, ça se fait en tout cas. Et puis on fera un chuteuil à ce petit chapitre. La semaine prochaine, si vous faites un nouveau chapitre, je le crée, si je le mets dans le dissiper, on va passer à la semaine prochaine, sinon c'est un peu plus tard. Donc il y aura probablement un deuxième chapitre, encore en tout cas ici, dans ce petit chapitre, qui te le donne. Voilà, je ne vais pas faire ça. Tu regardes ça. - Ah oui, donc pour la date, effectivement. Est-ce qu'on change de date ? Bon, tout d'accord. Après, on va pas le mettre la semaine prochaine, comme j'ai pas bien annoncé la semaine suivante, ça va pas changer. Mais si vous voulez, on peut le mettre le jeu lit ou le mettre le creux. - Je pense que ça ne mange pas ça. - De mes électroniques ? - De mes électroniques ? - De mes électroniques. - Ah, de 5, on sera pas là. - Ah, vous êtes pas là ! - Vous savez, on est en phase, on a des présentations, c'est pas les deux fois en même temps. - Non, c'est pas là qu'il y avait le coup, et pas là, on va être le 26. - On peut être là une fois qu'on a fini la présentation. ça c'est problème de conflurette c'est un peu vrai monsieur vous en baissez autre chose
 j'ai un problème sur celui-ci et je ne comprends pas pourquoi jamais jamais avoir un bon truc je veux un deux trois quatre cinq pour envoyer et ça je suis là j'ai mis mes mailles et mes deux équations et puis en matrice je veux dire un truc que je ne trouve pas très correct je pense que j'en ai le même problème la dernière fois c'est vraiment ton coût par mes deux jours je suis sûr j'ai fait un avril dans mes mailles les noces c'est difficile, les mailles par contre ça - Tu m'envoies quoi, comme il est très simple, si tu me fais un clean screen avec une partie de ça au dessus comme ça, je vois que ça vient. - Sinon y a tout, c'est en 8 pitons ça. - Bah écoute, envoie-moi ton code et tu me dis dans le mail les questions que tu veux que je vérifie, si tu veux que je vérifie tout, je vérifie tout. - Oui mais ça va vraiment être ton code. - Parce que c'est le même, donc si j'ai sûrement fait la même erreur qu'il avait passé,
 
-Tu seras assez gentil pour débrancher les choses. Je crois que je vais t'automne typiser.
-- C'est le chonc pour canard. - Sur le prochain, j'en fais un sous-tout le là, parce que vous allez venir un gars comme ça. - Sur le prochain, je veux que je vienne avec un canard. - Avec un canard ? - Avec un canard. - Tu prends un démo. - Un canard remplacé. Il est joué le canard ? C'est toi, tu n'en parles pas avec le petit canard ? Non ! C'est un canard d'un vol ou un canard sans en place ? Parce que j'ai acheté un canard dans la main et euh... Non, c'est un peu plus miroble ! Ah, mettre le petit canard en place, je comprends ! Le petit canard en passif pour les dents... Quoi ?

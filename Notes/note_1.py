@@ -26,24 +26,47 @@ def new_key(d):
 
 # exo 4
 
-
 def mel_monge(ilist):
     try:
+        if not isinstance(ilist, list) or len(ilist) < 2:
+            raise ValueError("ilist doit être une liste d'au moins 2 éléments")
+        
+        mlist = ilist.copy()  # on ne modifie pas la liste d'origine
+        
+        # --- Passe 1 : gauche -> droite ---
+        # On insère chaque élément au bon endroit dans la partie triée
+        for i in range(1, len(mlist)):
+            val = mlist[i]
+            j = i - 1
+            while j >= 0 and mlist[j] > val:
+                mlist[j + 1] = mlist[j]
+                j -= 1
+            mlist[j + 1] = val
+        
+        # --- Passe 2 : droite -> gauche ---
+        for i in range(len(mlist) - 2, -1, -1):
+            val = mlist[i]
+            j = i + 1
+            while j < len(mlist) and mlist[j] < val:
+                mlist[j - 1] = mlist[j]
+                j += 1
+            mlist[j - 1] = val
+        
+        # --- Passe 3 : gauche -> droite ---
+        for i in range(1, len(mlist)):
+            val = mlist[i]
+            j = i - 1
+            while j >= 0 and mlist[j] > val:
+                mlist[j + 1] = mlist[j]
+                j -= 1
+            mlist[j + 1] = val
+        
+        return mlist
     
-    expect ValueError as e
-        print(f"{}")
-    mlist = []
-    temp = []
-    for i in range(len(ilist)):
-        if i == 0:
-            mlist = ilist[0]
-            continue
-        elif i%2 == 0:
-            continue
-        else:
-            continue
+    except ValueError as e:
+        print(f"Erreur : {e}")
+        raise
 
-    return mlist
 
 if __name__ == "__main__":
     # Exo 1
@@ -59,4 +82,5 @@ if __name__ == "__main__":
     print(len(d))
     print(new_key(d))
     # Exo 4
+    print(mel_monge([12, 5, 8, 2, 10, 1]))
     

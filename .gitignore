@@ -5,3 +5,7 @@ __pycache__/
 .venv
 Labo/
 *.cap
+PP_Synthèse_Globale.md
+PP_1_Intro.md
+.ipynb_checkpoints
+note2.py
