@@ -33,7 +33,7 @@ def pm(f, a, b, N):
         x_milieu = a + (i + 0.5) * h
         valeur = float(f(x_milieu))
         if not np.isfinite(valeur):
-            raise ValueError("function doit renvoyer des valeurs finies")
+            raise ValueError("La function doit renvoyer des valeurs finies")
         esti += valeur
     
     return h*esti
@@ -111,7 +111,7 @@ def simpson(f, a, b, N):
         x = a + i * h
         valeur = float(f(x))
         if not np.isfinite(valeur):
-            raise ValueError("function doit renvoyer des valeurs finies")
+            raise ValueError("La function doit renvoyer des valeurs finies")
 
         # Poids : 1 aux extrémités, 4 aux indices impairs, 2 aux indices pairs
         if i == 0 or i == N:
@@ -130,17 +130,22 @@ if __name__ == "__main__":
     exacte = (np.exp(np.pi / 2) - 1) / 2   # ≈ 1.905239
     
     try:
-        PM = pm(f, a, b, 10000)
-        TRAP = trap(f, a, b, 10000)
-        SIMP = simpson(f,a,b, 10000)
+        PM = pm(f, a, b, 1000)
+        TRAP = trap(f, a, b, 1000)
+        SIMP = simpson(f,a,b, 1000)
         QUAD = scint.quad(f,a,b)
+        PM1 = pm(f, a, b, 20)
+        TRAP1 = trap(f, a, b, 20)
+        SIMP1 = simpson(f,a,b, 20)
+
         print(
             f"""
-    Exacte:         {exacte}
-    Quad:           {QUAD[0]}
-    Point Milieux:  {PM}          
-    Trapeze:        {TRAP}          
-    Simpson:        {SIMP}          
+    METHODE         N=1000\t\t\tN=20
+    Exacte:         {exacte}\t\t{exacte}
+    Quad:           {QUAD[0]}\t\t{QUAD[0]}     
+    Point Milieux:  {PM}\t\t{PM1}       
+    Trapeze:        {TRAP}\t\t{TRAP1}    
+    Simpson:        {SIMP}\t\t{SIMP1}    
             """)
     except ValueError as e:
         print(e)
