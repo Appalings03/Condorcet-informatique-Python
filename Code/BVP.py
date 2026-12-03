@@ -1,0 +1,2 @@
+from tridiag import tridiag
+
